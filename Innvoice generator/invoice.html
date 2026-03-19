@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="invoice.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+
+<body>
+
+    <div class="invoice-container">
+
+        <h1>Invoice Form</h1>
+
+        <!-- Row 1 : Customer Details -->
+        <div class="col">
+            <div class="row">
+                <div class="field">
+                    <label>Name</label>
+                    <input type="text" id="name" placeholder="Enter Name">
+                </div>
+
+                <div class="field">
+                    <label>Surname</label>
+                    <input type="text" id="surname" placeholder="Enter Surname">
+                </div>
+
+                <div class="field">
+                    <label>Date</label>
+                    <input type="date" id="date"> 
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="field">
+                    <label>Mobile</label>
+                    <input type="text" id="mobile" placeholder="Enter Mobile">
+                </div>
+
+                <div class="field">
+                    <label>Address</label>
+                    <input type="text" id="address" placeholder="Enter Address">
+                </div>
+            </div>
+        </div>
+
+
+
+        <!-- Row 2 : Product Details -->
+        <div class="col-1">
+            <div class="row">
+                <div class="field">
+                    <label>Product Name</label>
+                    <input type="text" id="productName" placeholder="Enter Name">
+                </div>
+
+                <div class="field">
+                    <label>Product Type</label>
+                    <input type="text" id="productType" placeholder="Enter Type" >
+                </div>
+
+                <div class="field">
+                    <label>Quantity</label>
+                    <input type="number" id="quantity" placeholder="Enter Quantity">
+                </div>
+
+                <div class="field">
+                    <label>Price</label>
+                    <input type="number" id="price" placeholder="Enter Price">
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="field">
+                    <label>SGST</label>
+                    <input type="number" id="sgst">
+                </div>
+
+                <div class="field">
+                    <label>CGST</label>
+                    <input type="number" id="cgst">
+                </div>
+
+                <div class="field">
+                    <label>Total Price</label>
+                    <input type="number" id="totalPrice" >
+                </div>
+
+            </div>
+        </div>
+
+        <button onclick="generatePDF()">Generate Invoice</button>
+
+    </div>
+
+</body>
+<script src="invoice.js"></script>
+</html>

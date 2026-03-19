@@ -1,0 +1,96 @@
+.main{
+    display: flex;
+    justify-content: center;
+}
+
+.container{
+    background: #9a9090;
+    padding: 15px;
+    display: flex;
+    width: 300px;
+    flex-direction: column;
+    justify-items: center;
+}
+
+.exp{
+    display: flex;
+    justify-content: center;
+}
+
+.row{
+    background: #fff;
+    margin-top: 12px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    /* border: 2px solid black; */
+    width: 270px;
+    height: 80px;
+}
+
+.sep{
+    border-left: 1px solid #ccc;
+    height: 55px;
+}
+
+.c{
+    display: flex;
+    flex-direction: column;
+}
+
+.b{
+    display: flex;
+    flex-direction: column;
+}
+
+.a{
+    display: flex;
+    flex-direction: column;
+}
+
+.sepe{
+    border: 1px solid #ccc ;
+    width: 250px;
+}
+
+.new-transaction{
+    display: flex;
+    flex-direction: column;
+}
+
+.tt{
+    padding-top: 10px;
+}
+
+.text{
+    width: 240px;
+    height: 23px;
+}
+
+.add-btn{
+    width: 300px;
+    height: 30px;
+}
+
+#list{
+    list-style: none;
+      margin: 0;
+    padding: 0;     
+    height: 100px;
+    overflow-y: scroll;
+}
+
+#list li{
+    list-style: none;
+    word-spacing: 180px;
+    text-transform: capitalize;
+    line-height: 30px;
+    background-color: white;
+    margin: 10px 0px 10px 0px;
+    padding-left: 8px;
+    padding-right: 8px;
+  
+}
+
+

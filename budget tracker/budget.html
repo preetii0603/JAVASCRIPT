@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="budget.css">
+</head>
+
+<body>
+    <div class="main">
+        <div class="container">
+            <h1 class="exp"> Expense Tracker </h1>
+            <div class="a">
+                <span>YOUR BALANCE</span>
+                <span><b id="total">$0</b></span>
+            </div>
+            <div class="row">
+                <div class="b">
+                    <span>INCOME</span>
+                    <span><b id="income">$0</b></span>
+                </div>
+                <div class="sep"></div>
+                <div class="c">
+                    <span> EXPENSE</span>
+                    <span><b id="expense"> $0</b></span>
+                </div>
+
+            </div>
+
+            <div class="history">
+                <h3>History</h3>
+                <ul id="list">
+                </ul>
+            </div>
+
+            <div class="new-transaction">
+                <h3>Add new transaction</h3>
+                <div class="sepe"></div><br>
+                <label>Text</label>
+                <input class="text" type="text" id="text" placeholder="Enter text...">
+                <label class="tt">Amount<br>(negative-expense,positive-income)</label>
+                <input class="text" type="text" id="amount" placeholder="Enter amount..."><br>
+                <button class="add-btn" onclick="BT()">Add transaction</button>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+<script src="budget.js"></script>
+
+</html>

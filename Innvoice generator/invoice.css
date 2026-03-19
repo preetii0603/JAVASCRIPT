@@ -1,0 +1,76 @@
+.col{
+    border: 1px solid rgb(129, 125, 125);
+    height: 220px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    border-radius: 8px  ;
+}
+
+.col-1{
+    margin-top: 13px;
+    margin-bottom: 13px;
+    border: 1px solid rgb(129, 125, 125);
+    height: 220px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    border-radius: 8px  ;
+}
+
+
+.invoice-container{
+    font-family: Arial;
+    color: white;
+    background: #031735; 
+    margin:auto;
+    padding:20px;
+    border-radius:8px;
+    box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+h1{
+    color: #017cff;
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.row{
+    display:flex;
+    flex-wrap:wrap;
+    margin-bottom:20px;
+}
+
+.field{
+    flex:1;
+    min-width:150px;
+    margin:10px;
+}
+
+.field label{
+    display:block;
+    font-weight:bold;
+    margin-bottom:5px;
+}
+
+.field input{
+    width:60%;
+    padding:8px;
+    border:1px solid #ccc;
+    border-radius:4px;
+}
+
+button{
+    display:block;
+    margin:auto;
+    padding:10px 20px;
+    background:#007bff;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#0056b3;
+}
